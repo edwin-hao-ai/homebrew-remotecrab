@@ -1,6 +1,6 @@
 cask "remotecrab" do
-  version "1.4.8"
-  sha256 "93a581303498098074f3345e22ba4dc7eb306b776ac22d4ee453f058a7e51665"
+  version "1.4.9"
+  sha256 "39ce335f1593421a374ae3d955a5f5f5daa61eac627b787f549cff47eec35edf"
 
   url "https://vgoapp.com/downloads/RemoteCrab-#{version}.dmg"
   name "RemoteCrab"
